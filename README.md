@@ -91,26 +91,39 @@
 </a>
 </p>
 
-<!-- QUITAR
 
 ## Projects
-
-<a href="https://github.com/Nneji123/Website-Blocker">
+<div align="center">
+<a href="https://github.com/danielferdiaz04/Proyecto-Predicci-n-Diabetes-IA">
 
   <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-<!-- QUITAR
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=nneji123&repo=Website-Blocker&theme=tokyonight" />
+  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=danielferdiaz04&repo=Proyecto-Predicci-n-Diabetes-IA&theme=tokyonight" />
 
 </a>  
 
-<a href="https://github.com/Nneji123/Alien-Shooter">
+<a href="https://github.com/Parritoso/RVA">
 
   <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-<!-- QUITAR
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=nneji123&repo=Alien-Shooter&theme=tokyonight" />
+  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Parritoso&repo=RVA&theme=tokyonight" />
 
 </a> 
 
+<a href="https://github.com/danielferdiaz04/Algoritmo-de-prediccion-de-temperaturas">
+
+  <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
+  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=danielferdiaz04&repo=Algoritmo-de-prediccion-de-temperaturas&theme=tokyonight" />
+
+</a> 
+
+<a href="https://github.com/danielferdiaz04/VOT-Vision-Challenge">
+
+  <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
+  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=danielferdiaz04&repo=VOT-Vision-Challenge&theme=tokyonight" />
+
+</a>
+</div>
+
+<!-- QUITAR
 
 ## Github Stats <img src = "https://i.pinimg.com/originals/65/c4/f4/65c4f452571be1261e9c623f7da488ac.gif" width = 35px>
 
