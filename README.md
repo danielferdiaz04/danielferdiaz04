@@ -97,33 +97,31 @@
 <a href="https://github.com/danielferdiaz04/Proyecto-Predicci-n-Diabetes-IA">
 
   <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=danielferdiaz04&repo=Proyecto-Predicci-n-Diabetes-IA&theme=tokyonight" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=danielferdiaz04&repo=Proyecto-Predicci-n-Diabetes-IA&theme=tokyonight" />
 
 </a>  
 
 <a href="https://github.com/Parritoso/RVA">
 
   <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Parritoso&repo=RVA&theme=tokyonight" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Parritoso&repo=RVA&theme=tokyonight" />
 
 </a> 
 
 <a href="https://github.com/danielferdiaz04/Algoritmo-de-prediccion-de-temperaturas">
 
   <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=danielferdiaz04&repo=Algoritmo-de-prediccion-de-temperaturas&theme=tokyonight" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=danielferdiaz04&repo=Algoritmo-de-prediccion-de-temperaturas&theme=tokyonight" />
 
 </a> 
 
 <a href="https://github.com/danielferdiaz04/VOT-Vision-Challenge">
 
   <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=danielferdiaz04&repo=VOT-Vision-Challenge&theme=tokyonight" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=danielferdiaz04&repo=VOT-Vision-Challenge&theme=tokyonight" />
 
 </a>
 </div>
-
-<!-- QUITAR
 
 ## Github Stats <img src = "https://i.pinimg.com/originals/65/c4/f4/65c4f452571be1261e9c623f7da488ac.gif" width = 35px>
 
@@ -132,10 +130,10 @@
   <summary><b>💻 GitHub Profile Stats</b></summary>
   <br/>
   <p align="center">
-    <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Ifeanyi's Github Stats" src="https://github-readme-stats.vercel.app/api?username=nneji123&show_icons=true&count_private=true&theme=tokyonight" height="192px"/></a>
+    <a href="https://github.com/danielferdiaz04/github-readme-stats"><img alt="Daniel's Github Stats" src="https://github-readme-stats.vercel.app/api?username=danielferdiaz04&show_icons=true&count_private=true&theme=tokyonight" height="192px"/></a>
 <br/>
   &nbsp;
-	  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nneji123&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="nneji123" height="192px"/>
+	  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=danielferdiaz04&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="danielferdiaz04" height="192px"/>
   <br/>
   </p>
 </details>
@@ -144,15 +142,18 @@
 <details>
   <summary><b>⚡ Recent GitHub Activity</b></summary>
   <br/>
-   <a href="https://github.com/nneji123"><img alt="Ifeanyi's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=nneji123&custom_title=Ifeanyi's%20Contribution%20Graph&theme=react-dark" /></a>
+<a href="https://github.com/danielferdiaz04">
+  <img
+    alt="Daniel's Contribution Graph"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=danielferdiaz04&custom_title=Daniel's%20Contribution%20Graph&theme=react-dark"
+  />
+</a>
   <br/>
-
 </details>
-
 <br/>
 
 ## 🏆GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=nneji123&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
+![](https://github-profile-trophy.vercel.app/?username=danielferdiaz04&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
 
 
 
@@ -164,7 +165,5 @@
 </p>
 
 -----
-Credits: [Nneji123](https://github.com/Nneji123)
 
-Last Edited on: 4/30/2022
- QUITAR -->
+Last Edited on: 22/12/2026
