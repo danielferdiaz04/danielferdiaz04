@@ -161,7 +161,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/danielferdiaz04/danielferdiaz04/output/github-snake.svg?palette=github-dark"
+    src="https://raw.githubusercontent.com/danielferdiaz04/danielferdiaz04/output/github-snake-dark.svg"
     alt="GitHub Contribution Snake"
   />
 </p>
