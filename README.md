@@ -126,7 +126,7 @@
 ## Github Stats <img src = "https://i.pinimg.com/originals/65/c4/f4/65c4f452571be1261e9c623f7da488ac.gif" width = 35px>
 
 
-<details> 
+<details open> 
   <summary><b>💻 GitHub Profile Stats</b></summary>
   <br/>
   <p align="center">
@@ -139,7 +139,7 @@
 </details>
 
 
-<details>
+<details open>
   <summary><b>⚡ Recent GitHub Activity</b></summary>
   <br/>
 <a href="https://github.com/danielferdiaz04">
